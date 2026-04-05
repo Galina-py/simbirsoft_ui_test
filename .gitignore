@@ -1,0 +1,28 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Allure отчёты
+allure-results/
+allure-report/
+
+# Системные файлы Mac
+.DS_Store
+.AppleDouble
+
+# Pytest
+.pytest_cache/
+
+# Файлы IDE
+.idea/
+.vscode/
+*.iml
+
+# Логи
+*.log
